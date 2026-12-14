@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-2-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-3-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-12--14--2026-green?style=for-the-badge)
 
@@ -16,16 +16,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **0** |
+| 🟢 Easy | **1** |
 | 🟡 Medium | **2** |
 | 🔴 Hard | **0** |
-| **Total** | **2** |
+| **Total** | **3** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **2** |
+| Java | **3** |
 
 ## 📂 Repository Structure
 
@@ -47,18 +47,3 @@
 *Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0258-add-digits](https://github.com/surjyatapa04/DSA/tree/master/0258-add-digits) |
-## Simulation
-|  |
-| ------- |
-| [0258-add-digits](https://github.com/surjyatapa04/DSA/tree/master/0258-add-digits) |
-## Number Theory
-|  |
-| ------- |
-| [0258-add-digits](https://github.com/surjyatapa04/DSA/tree/master/0258-add-digits) |
-<!---LeetCode Topics End-->
