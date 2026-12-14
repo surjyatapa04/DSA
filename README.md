@@ -47,3 +47,10 @@
 *Last updated: 2026-12-14* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/surjyatapa04/DSA/tree/master/0007-reverse-integer) |
+<!---LeetCode Topics End-->
