@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-4-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-5-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--16-green?style=for-the-badge)
 
@@ -18,16 +18,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **2** |
+| 🟢 Easy | **3** |
 | 🟡 Medium | **2** |
 | 🔴 Hard | **0** |
-| **Total** | **4** |
+| **Total** | **5** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **4** |
+| Java | **5** |
 
 ## 📂 Repository Structure
 
@@ -51,23 +51,3 @@
 *Last updated: 2026-12-16* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0326-power-of-three](https://github.com/surjyatapa04/DSA/tree/master/0326-power-of-three) |
-| [0412-fizz-buzz](https://github.com/surjyatapa04/DSA/tree/master/0412-fizz-buzz) |
-## String
-|  |
-| ------- |
-| [0412-fizz-buzz](https://github.com/surjyatapa04/DSA/tree/master/0412-fizz-buzz) |
-## Simulation
-|  |
-| ------- |
-| [0412-fizz-buzz](https://github.com/surjyatapa04/DSA/tree/master/0412-fizz-buzz) |
-## Recursion
-|  |
-| ------- |
-| [0326-power-of-three](https://github.com/surjyatapa04/DSA/tree/master/0326-power-of-three) |
-<!---LeetCode Topics End-->
