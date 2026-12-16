@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-6-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-7-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--16-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **3** |
-| 🟡 Medium | **3** |
+| 🟡 Medium | **4** |
 | 🔴 Hard | **0** |
-| **Total** | **6** |
+| **Total** | **7** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **6** |
+| Java | **7** |
 
 ## 📂 Repository Structure
 
@@ -51,34 +51,3 @@
 *Last updated: 2026-12-16* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Math
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Enumeration
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Number Theory
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Primality Test
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Sieve Theory
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-## Prime Number Sieve
-|  |
-| ------- |
-| [0204-count-primes](https://github.com/surjyatapa04/DSA/tree/master/0204-count-primes) |
-<!---LeetCode Topics End-->
