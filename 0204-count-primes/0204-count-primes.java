@@ -1,17 +1,26 @@
 class Solution {
     public int countPrimes(int n) {
-        boolean[] crossedOut = new boolean[n];
-        int count = 0;
-
-        for (int i = 2; i < n; i++) {
-            if (!crossedOut[i]) {
-                count++;
-                for (int j = i * 2; j < n; j += i) {
-                    crossedOut[j] = true;
+        if (n <= 2) {
+            return 0;
+        }
+        int count = 1;
+        n = n - 1;
+        if (n % 2 == 0) {
+            n--;
+        }
+        while (n > 2) {
+            boolean isPrime = true;
+            for (int i = 3; i * i <= n; i += 2) {
+                if (n % i == 0) {
+                    isPrime = false;
+                    break;
                 }
             }
+            if (isPrime) {
+                count++;
+            }
+            n -= 2;
         }
-
         return count;
     }
 }
