@@ -56,6 +56,7 @@
 ## Math
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/surjyatapa04/DSA/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/surjyatapa04/DSA/tree/master/0412-fizz-buzz) |
 ## String
 |  |
@@ -65,4 +66,8 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/surjyatapa04/DSA/tree/master/0412-fizz-buzz) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/surjyatapa04/DSA/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
