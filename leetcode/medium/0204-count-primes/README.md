@@ -44,25 +44,34 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 126 ms (beats 32.48%)  
-**Memory:** 51 MB (beats 13.60%)  
-**Submitted:** 2026-12-16T16:26:51.398Z  
+**Runtime:** 2042 ms (beats 5.01%)  
+**Memory:** 41.9 MB (beats 96.25%)  
+**Submitted:** 2026-12-16T17:23:48.328Z  
 
 ```java
 class Solution {
     public int countPrimes(int n) {
-        boolean[] crossedOut = new boolean[n];
-        int count = 0;
-
-        for (int i = 2; i < n; i++) {
-            if (!crossedOut[i]) {
-                count++;
-                for (int j = i * 2; j < n; j += i) {
-                    crossedOut[j] = true;
+        if (n <= 2) {
+            return 0;
+        }
+        int count = 1;
+        n = n - 1;
+        if (n % 2 == 0) {
+            n--;
+        }
+        while (n > 2) {
+            boolean isPrime = true;
+            for (int i = 3; i * i <= n; i += 2) {
+                if (n % i == 0) {
+                    isPrime = false;
+                    break;
                 }
             }
+            if (isPrime) {
+                count++;
+            }
+            n -= 2;
         }
-
         return count;
     }
 }
