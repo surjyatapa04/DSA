@@ -51,3 +51,14 @@
 *Last updated: 2026-12-17* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/surjyatapa04/DSA/tree/master/0724-find-pivot-index) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/surjyatapa04/DSA/tree/master/0724-find-pivot-index) |
+<!---LeetCode Topics End-->
