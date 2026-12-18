@@ -51,3 +51,14 @@
 *Last updated: 2026-12-18* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/surjyatapa04/DSA/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/surjyatapa04/DSA/tree/master/0283-move-zeroes) |
+<!---LeetCode Topics End-->
