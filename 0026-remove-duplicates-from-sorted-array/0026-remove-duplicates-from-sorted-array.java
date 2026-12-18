@@ -1,18 +1,12 @@
-import java.util.LinkedHashSet;
-import java.util.Set;
-
 class Solution {
     public int removeDuplicates(int[] nums) {
-        Set<Integer> set = new LinkedHashSet<>();
-        for (int num : nums) {
-            set.add(num);
+        int k = 1; // count of unique elements
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] != nums[k - 1]) {
+                nums[k] = nums[i];
+                k++;
+            }
         }
-
-        int i = 0;
-        for (int num : set) {
-            nums[i++] = num;
-        }
-
-        return set.size();
+        return k;
     }
 }
