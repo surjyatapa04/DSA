@@ -45,8 +45,8 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 95.68%)  
-**Memory:** 62.9 MB (beats 23.01%)  
-**Submitted:** 2026-12-22T07:42:42.827Z  
+**Memory:** 62.8 MB (beats 23.01%)  
+**Submitted:** 2026-12-22T07:44:18.969Z  
 
 ```java
 class Solution {
@@ -54,12 +54,11 @@ class Solution {
         int candidate = 0;
         int count = 0;
 
-        for (int num : nums) {
+        for (int i = 0; i < nums.length; i++) {
             if (count == 0) {
-                candidate = num;
-            }
-
-            if (num == candidate) {
+                candidate = nums[i];
+                count = 1;
+            } else if (nums[i] == candidate) {
                 count++;
             } else {
                 count--;
